@@ -70,7 +70,7 @@ paragraph, or drop a component to fit.
   Known gaps to state honestly: whether Make bills a failed module run (not stated); Make's retry
   attempt range (reported only); Zapier Autoreplay schedule (not stated).
 - Citations in the exact form of the map's appendix.
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to the English word. No Chinese terms needed on these pages.
 - Titles, widget ids and class names must not collide with siblings. Do not use these titles:
   "Retries, and what they quietly cost", "Rerun-safe by construction", "Run it like production",

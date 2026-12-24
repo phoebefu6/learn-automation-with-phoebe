@@ -65,7 +65,7 @@ for keywords you hit.
 ## Iron rules you must not break (from SKILL.md, repeated because they cause rework)
 
 No em/en dashes anywhere. No meta text ("this course", "in this course"). "by Phoebe Fu", never
-"built with". Never "draw"/"draws". English words by default; any Chinese term carries its
+"built with". Describe chance in plain words. English words by default; any Chinese term carries its
 English in brackets. Contested evidence: teach the disagreement. Bump `?v=` after css/js change.
 Every page number must be one the widget actually prints. No `materials/` or "source map" wording
 on the landing page. Titles/ids/classes must not collide with ds siblings (grep
